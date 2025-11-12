@@ -1,0 +1,14 @@
+{
+  "sistema": "Academico",
+  "timestamp": 1761683410,
+  "usuarios": [
+    {
+      "usuario": "admin",
+      "tipo": 1,
+      "ativo": true
+    }
+  ],
+  "turmas": [
+
+  ]
+}

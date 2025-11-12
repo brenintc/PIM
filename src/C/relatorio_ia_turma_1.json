@@ -1,0 +1,32 @@
+{
+  "sistema": "Academico",
+  "timestamp": 1761892758,
+  "usuarios": [
+    {
+      "usuario": "admin",
+      "tipo": 1,
+      "ativo": true
+    },
+    {
+      "usuario": "Cleber",
+      "tipo": 2,
+      "ativo": true
+    }
+  ],
+  "turmas": [
+    {
+      "id": 1,
+      "codigo": "01",
+      "disciplina": "ENG",
+      "vagas_total": 32763,
+      "vagas_ocupadas": 0
+    },
+    {
+      "id": 2,
+      "codigo": "DE",
+      "disciplina": "SW",
+      "vagas_total": 100,
+      "vagas_ocupadas": 0
+    }
+  ]
+}
